@@ -1,0 +1,8 @@
+faiss-cpu
+sentence-transformers
+spacy
+networkx
+python-louvain
+tiktoken
+numpy
+nltk

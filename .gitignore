@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Large artifacts (optional but recommended)
+data/processed/*.index
+data/processed/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db

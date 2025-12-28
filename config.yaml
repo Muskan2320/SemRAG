@@ -1,0 +1,6 @@
+chunking:
+  max_tokens: 1024
+  overlap: 128
+
+retrieval:
+  top_k: 5
